@@ -759,7 +759,7 @@ bool Reduction::reduce_set_folding(Tmp& tmp)
             if (set_neighbors.size() > 2)
                 break;
         }
-        if (set_neighbors.size() > 2)
+        if (set_neighbors.size() != 2)
             continue;
 
         SetId neighbor_id_1 = *set_neighbors.begin();
